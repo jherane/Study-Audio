@@ -38,7 +38,7 @@ for slug, show in cfg["shows"].items():
     <language>en</language>
     <description>{html.escape(show['description'])}</description>
     <itunes:author>Jherane Patmore</itunes:author>
-    <itunes:image href="{base}/{slug}/cover.jpg"/>
+    <itunes:image href="{base}/{slug}/cover-2.jpg"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
