@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Corp Fin Tales</title>
+    <link>https://jherane.github.io/study-audio/</link>
+    <atom:link href="https://jherane.github.io/study-audio/corpfin/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>Study audio for SBRM6020 Corporate Finance: the Corp Fin Tales, read aloud. Personal study feed.</description>
+    <itunes:author>Jherane Patmore</itunes:author>
+    <itunes:image href="https://jherane.github.io/study-audio/corpfin/cover.jpg"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Tale I: The Partner</title>
+      <description>Interest, compounding and discounting. Future value, present value, the three rules of time travel, and NPV of a stream. Goes with the Tale I Scribe workbook.</description>
+      <enclosure url="https://jherane.github.io/study-audio/corpfin/01-the-partner.mp3" length="6272045" type="audio/mpeg"/>
+      <guid isPermaLink="false">corpfin-01-the-partner.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>00:13:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

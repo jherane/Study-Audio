@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Quants Study Audio</title>
+    <link>https://jherane.github.io/study-audio/</link>
+    <atom:link href="https://jherane.github.io/study-audio/quants/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>Study audio for SBCO6520 Quantitative Methods and Statistical Techniques. Personal study feed.</description>
+    <itunes:author>Jherane Patmore</itunes:author>
+    <itunes:image href="https://jherane.github.io/study-audio/quants/cover.jpg"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>About this feed</title>
+      <description>A short marker so the feed can be followed. New audio will appear here.</description>
+      <enclosure url="https://jherane.github.io/study-audio/quants/00-about-this-feed.mp3" length="77094" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-00-about-this-feed.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>00:00:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

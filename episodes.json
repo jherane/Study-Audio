@@ -1,0 +1,31 @@
+{
+  "base": "https://jherane.github.io/study-audio",
+  "shows": {
+    "corpfin": {
+      "title": "Corp Fin Tales",
+      "description": "Study audio for SBRM6020 Corporate Finance: the Corp Fin Tales, read aloud. Personal study feed.",
+      "episodes": [
+        {
+          "file": "01-the-partner.mp3",
+          "title": "Tale I: The Partner",
+          "date": "2026-12-19",
+          "description": "Interest, compounding and discounting. Future value, present value, the three rules of time travel, and NPV of a stream. Goes with the Tale I Scribe workbook.",
+          "duration": "00:13:03"
+        }
+      ]
+    },
+    "quants": {
+      "title": "Quants Study Audio",
+      "description": "Study audio for SBCO6520 Quantitative Methods and Statistical Techniques. Personal study feed.",
+      "episodes": [
+        {
+          "file": "00-about-this-feed.mp3",
+          "title": "About this feed",
+          "date": "2026-12-19",
+          "description": "A short marker so the feed can be followed. New audio will appear here.",
+          "duration": "00:00:09"
+        }
+      ]
+    }
+  }
+}
