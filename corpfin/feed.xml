@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Corp Fin Tales</title>
+    <title>Corp Fin</title>
     <link>https://jherane.github.io/Study-Audio/</link>
     <atom:link href="https://jherane.github.io/Study-Audio/corpfin/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>

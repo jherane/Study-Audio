@@ -2,7 +2,7 @@
   "base": "https://jherane.github.io/Study-Audio",
   "shows": {
     "corpfin": {
-      "title": "Corp Fin Tales",
+      "title": "Corp Fin",
       "description": "Study audio for SBRM6020 Corporate Finance: the Corp Fin Tales, read aloud. Personal study feed.",
       "episodes": [
         {
@@ -22,7 +22,7 @@
       ]
     },
     "quants": {
-      "title": "Quants Study Audio",
+      "title": "Quant",
       "description": "Study audio for SBCO6520 Quantitative Methods and Statistical Techniques. Personal study feed.",
       "episodes": [
         {
