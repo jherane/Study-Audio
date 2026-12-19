@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Week 1 Primer: Standard Deviation and Common Statistical Traps</title>
+      <description>Pre-class primer for Sunday 3 January 2027. Descriptive versus inferential statistics, types of variable, the four scales of measurement, mean, median and mode, and the standard deviation worked by hand. Made from the Week 1 Podcast Primer. Listen first, then work the calculation on paper.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/quants/week-01-primer-standard-deviation-and-traps.mp3" length="11442058" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-week-01-primer-standard-deviation-and-traps.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 10:01:00 +0000</pubDate>
+      <itunes:duration>00:23:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>About this feed</title>
       <description>A short marker so the feed can be followed. New audio will appear here.</description>
       <enclosure url="https://jherane.github.io/Study-Audio/quants/00-about-this-feed.mp3" length="77094" type="audio/mpeg"/>

@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Week 1 Primer: Surviving Week One Corporate Finance</title>
+      <description>Pre-class primer for Sunday 3 January 2027. The four pillars, five principles and five functions; business structures and double taxation; the agency problem; and the time value of money up to perpetuities. Made from the Week 1 Podcast Primer. Listen first, then do the reading and the workbook.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/corpfin/week-01-primer-surviving-week-one.mp3" length="12688138" type="audio/mpeg"/>
+      <guid isPermaLink="false">corpfin-week-01-primer-surviving-week-one.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 10:01:00 +0000</pubDate>
+      <itunes:duration>00:26:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tale I: The Partner</title>
       <description>Interest, compounding and discounting. Future value, present value, the three rules of time travel, and NPV of a stream. Goes with the Tale I Scribe workbook.</description>
       <enclosure url="https://jherane.github.io/Study-Audio/corpfin/01-the-partner.mp3" length="6272045" type="audio/mpeg"/>
