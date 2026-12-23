@@ -38,6 +38,20 @@
           "date": "2026-12-19",
           "description": "Pre-class primer for Sunday 3 January 2027. Descriptive versus inferential statistics, types of variable, the four scales of measurement, mean, median and mode, and the standard deviation worked by hand. Made from the Week 1 Podcast Primer. Listen first, then work the calculation on paper.",
           "duration": "00:23:49"
+        },
+        {
+          "file": "01-test-the-bell-the-spread-and-the-table.mp3",
+          "title": "Test Episode 1: The Bell, the Spread and the Table",
+          "date": "2026-12-23",
+          "description": "A test of the two-host driving format. Gauss and the lost planet Ceres, Galton's bean machine, the mean and standard deviation, the zed score, and what the z-table actually measures, including the half trap. Pitched to preview the Workbook 1 z-table work. Listen, then tell Claude what to change.",
+          "duration": "00:18:27"
+        },
+        {
+          "file": "02-test-odds-evidence-and-horse-kicks.mp3",
+          "title": "Test Episode 2: Odds, Evidence and Horse Kicks",
+          "date": "2026-12-23",
+          "description": "A test of the two-host driving format. The 1654 gambler's puzzles, the complement, the three probability rules, conditional probability, Bayes with a bolt supplier, and a first look at the binomial and the Poisson through Prussian cavalry. Previews the 1 to 6 January probability work. Listen, then tell Claude what to change.",
+          "duration": "00:17:15"
         }
       ]
     }
