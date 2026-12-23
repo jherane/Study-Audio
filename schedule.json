@@ -1,0 +1,13 @@
+{
+  "note": "Planned release dates (Jamaica time). An entry only goes live when its audio file is in queue/<show>/ AND its release date has arrived; until then it is skipped. Edit dates freely. You can also skip this file: upload audio named like 2027-01-04 Tale II The Weekly Hand.mp3 into queue/corpfin/ and it releases on that date.",
+  "corpfin": [
+    {"file": "02-the-weekly-hand.mp3", "title": "Tale II: The Weekly Hand", "release": "2027-01-04", "description": "Annuities, perpetuities and growing cash flows. Ahead of class Week 2 (Sun 10 Jan)."},
+    {"file": "03-the-monthly-clock.mp3", "title": "Tale III: The Monthly Clock", "release": "2027-01-07", "description": "Compounding frequency, effective annual rate and continuous compounding."},
+    {"file": "04-the-dead-pledge.mp3", "title": "Tale IV: The Dead Pledge", "release": "2027-01-14", "description": "Loans: amortisation, solving for the payment, the rate and the number of periods."},
+    {"file": "06-the-scales.mp3", "title": "Tale VI: The Scales", "release": "2027-01-11", "description": "Financial statements, cash flow and ratios. Ahead of class Week 3 (Sun 17 Jan)."},
+    {"file": "07-the-committee.mp3", "title": "Tale VII: The Committee", "release": "2027-01-18", "description": "Capital budgeting: NPV, payback, IRR, profitability index. Ahead of class Week 4 (Sun 24 Jan)."},
+    {"file": "08-the-solar-roof.mp3", "title": "Tale VIII: The Solar Roof", "release": "2027-01-25", "description": "Free cash flow, relevant cash flows, terminal value, real options. Ahead of class Week 5 (Sun 31 Jan)."},
+    {"file": "09-the-hurdle.mp3", "title": "Tale IX: The Hurdle", "release": "2027-02-01", "description": "Cost of debt and equity, and the weighted average cost of capital. Ahead of class Week 6 (Sun 7 Feb)."}
+  ],
+  "quants": []
+}
