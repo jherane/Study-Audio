@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Test Episode 1, take 2: The Bell, the Spread and the Table (new voices)</title>
+      <description>The same script as test episode 1, re-recorded with a different voice pair and more varied pacing. Compare it with take 1 and tell Claude whether the voices are better.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/quants/03-test-the-bell-the-spread-and-the-table-v2.mp3" length="9173421" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-03-test-the-bell-the-spread-and-the-table-v2.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 10:04:00 +0000</pubDate>
+      <itunes:duration>00:19:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Test Episode 2: Odds, Evidence and Horse Kicks</title>
       <description>A test of the two-host driving format. The 1654 gambler&#x27;s puzzles, the complement, the three probability rules, conditional probability, Bayes with a bolt supplier, and a first look at the binomial and the Poisson through Prussian cavalry. Previews the 1 to 6 January probability work. Listen, then tell Claude what to change.</description>
       <enclosure url="https://jherane.github.io/Study-Audio/quants/02-test-odds-evidence-and-horse-kicks.mp3" length="8284344" type="audio/mpeg"/>
