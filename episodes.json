@@ -59,6 +59,27 @@
           "date": "2026-12-23",
           "description": "The same script as test episode 1, re-recorded with a different voice pair and more varied pacing. Compare it with take 1 and tell Claude whether the voices are better.",
           "duration": "00:19:07"
+        },
+        {
+          "file": "04-the-shape-of-predictable-errors.mp3",
+          "title": "The Shape of Predictable Errors",
+          "date": "2026-12-23",
+          "description": "The bell curve, the standard deviation and the z-table. Overview made in NotebookLM from Claude's source document.",
+          "duration": "00:24:47"
+        },
+        {
+          "file": "05-how-gambling-puzzles-invented-probability.mp3",
+          "title": "How Gambling Puzzles Invented Probability",
+          "date": "2026-12-23",
+          "description": "The probability rules, conditional probability and Bayes, with a preview of the binomial and Poisson. Overview made in NotebookLM from Claude's source document.",
+          "duration": "00:25:58"
+        },
+        {
+          "file": "06-why-small-samples-beat-big-data.mp3",
+          "title": "Why Small Samples Beat Big Data",
+          "date": "2026-12-23",
+          "description": "Confidence intervals and sample size. Overview made in NotebookLM from Claude's source document.",
+          "duration": "00:25:26"
         }
       ]
     }

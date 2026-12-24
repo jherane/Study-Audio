@@ -12,6 +12,33 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Why Small Samples Beat Big Data</title>
+      <description>Confidence intervals and sample size. Overview made in NotebookLM from Claude&#x27;s source document.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/quants/06-why-small-samples-beat-big-data.mp3" length="12220042" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-06-why-small-samples-beat-big-data.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 10:07:00 +0000</pubDate>
+      <itunes:duration>00:25:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How Gambling Puzzles Invented Probability</title>
+      <description>The probability rules, conditional probability and Bayes, with a preview of the binomial and Poisson. Overview made in NotebookLM from Claude&#x27;s source document.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/quants/05-how-gambling-puzzles-invented-probability.mp3" length="12475594" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-05-how-gambling-puzzles-invented-probability.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 10:06:00 +0000</pubDate>
+      <itunes:duration>00:25:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Shape of Predictable Errors</title>
+      <description>The bell curve, the standard deviation and the z-table. Overview made in NotebookLM from Claude&#x27;s source document.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/quants/04-the-shape-of-predictable-errors.mp3" length="11906122" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-04-the-shape-of-predictable-errors.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 10:05:00 +0000</pubDate>
+      <itunes:duration>00:24:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Test Episode 1, take 2: The Bell, the Spread and the Table (new voices)</title>
       <description>The same script as test episode 1, re-recorded with a different voice pair and more varied pacing. Compare it with take 1 and tell Claude whether the voices are better.</description>
       <enclosure url="https://jherane.github.io/Study-Audio/quants/03-test-the-bell-the-spread-and-the-table-v2.mp3" length="9173421" type="audio/mpeg"/>
