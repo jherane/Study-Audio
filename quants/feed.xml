@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>McClave Ch 1: How to Spot Lies in Statistics</title>
+      <description>Based on Chapter 1 of McClave, Statistics for Business and Economics. Overview made in NotebookLM.</description>
+      <enclosure url="https://jherane.github.io/Study-Audio/quants/07-how-to-spot-lies-in-statistics.mp3" length="10977994" type="audio/mpeg"/>
+      <guid isPermaLink="false">quants-07-how-to-spot-lies-in-statistics.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 10:05:00 +0000</pubDate>
+      <itunes:duration>00:22:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Small Samples Beat Big Data</title>
       <description>Confidence intervals and sample size. Overview made in NotebookLM from Claude&#x27;s source document.</description>
       <enclosure url="https://jherane.github.io/Study-Audio/quants/06-why-small-samples-beat-big-data.mp3" length="12220042" type="audio/mpeg"/>

@@ -59,6 +59,13 @@
           "date": "2026-12-23",
           "description": "Confidence intervals and sample size. Overview made in NotebookLM from Claude's source document.",
           "duration": "00:25:26"
+        },
+        {
+          "file": "07-how-to-spot-lies-in-statistics.mp3",
+          "title": "McClave Ch 1: How to Spot Lies in Statistics",
+          "date": "2026-12-26",
+          "description": "Based on Chapter 1 of McClave, Statistics for Business and Economics. Overview made in NotebookLM.",
+          "duration": "00:22:51"
         }
       ]
     }
